@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Customer Feedback & Sentiment Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Smart Customer Feedback & Sentiment Analyzer 🚀</h1>
+        <h3 class="author">Developed by: K. Hitesh Reddy</h3>
+
+        <textarea id="feedback" placeholder="Type your feedback here..." oninput="analyzeSentiment()"></textarea>
+
+        <div class="buttons">
+            <button onclick="analyzeSentiment()">Analyze</button>
+            <button onclick="clearText()" class="clear-btn">Clear</button>
+        </div>
+
+        <div class="stats">
+            <p>Total Words: <span id="wordCount">0</span></p>
+            <p>Positive Score: <span id="positiveScore">0</span></p>
+            <p>Negative Score: <span id="negativeScore">0</span></p>
+        </div>
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
